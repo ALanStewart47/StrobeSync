@@ -1,0 +1,42 @@
+QScrollArea#dashboard, QWidget#page { background: #F8FAFC; border: 0; }
+QWidget { color: #0F172A; }
+QLabel { background: transparent; border: none; }
+QFrame[card="true"] { background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 12px; }
+QLabel[role="brand"] { color: #315EAC; }
+QLabel[role="secondary"] { color: #64748B; }
+QLabel[role="unit"] { color: #53647B; }
+QFrame#parameters QWidget#parameter { background: transparent; }
+QFrame#dutyCard[alarm="true"] { background: #FEF2F2; border: 1px solid #EF4444; }
+QLabel#dutyValue[alarm="true"] { color: #C92D35; }
+QLabel#dutyNote[alarm="true"] {
+    background: #FEE2E2; color: #B4232D; border-radius: 4px; padding: 2px 6px;
+}
+QLabel#overlap {
+    background: #FEF2F2; color: #B4232D; border: 1px solid #FECACA;
+    border-radius: 7px; padding: 6px 10px;
+}
+QSpinBox, QDoubleSpinBox {
+    color: #17283F; background: #F8FAFC; border: 1px solid #D5DFEB; border-radius: 5px;
+    padding: 2px 6px; selection-background-color: #2563EB;
+}
+QSpinBox:focus, QDoubleSpinBox:focus { border-color: #2563EB; }
+QSlider::groove:horizontal { height: 4px; background: #E3EAF3; border-radius: 2px; }
+QSlider::sub-page:horizontal { background: #3B82F6; border-radius: 2px; }
+QSlider::handle:horizontal {
+    width: 12px; margin: -5px 0; border: 2px solid #3B82F6; background: white; border-radius: 7px;
+}
+QSlider::handle:horizontal:focus { border-color: #163F90; background: #DCEAFE; }
+QFrame[segments="true"] { background: #EDF2F7; border: 1px solid #E2E8F0; border-radius: 7px; }
+QPushButton[segment="true"] {
+    background: transparent; color: #53647B; border: 1px solid transparent;
+    border-radius: 5px; padding: 4px 8px; font-weight: 600;
+}
+QPushButton[segment="true"]:hover { background: #DFE8F2; }
+QPushButton[segment="true"]:checked { background: #254F97; color: white; }
+QPushButton[segment="true"]:focus { border: 1px solid #4595FF; }
+QFrame#modeButtons QPushButton:checked { background: #213650; color: white; }
+QLabel#scope { background: #EEF4FB; color: #34577F; border-radius: 5px; padding: 4px 8px; }
+QLabel#pulseTip { color: white; background: rgba(15, 23, 42, 242); border-radius: 7px; padding: 7px 10px; }
+QScrollBar:vertical { background: #F8FAFC; width: 9px; margin: 0; }
+QScrollBar::handle:vertical { background: #CCD6E2; border-radius: 4px; min-height: 24px; }
+QScrollBar::add-line:vertical, QScrollBar::sub-line:vertical { height: 0; }

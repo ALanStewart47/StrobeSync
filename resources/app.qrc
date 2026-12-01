@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/strobesync">
+    <file>theme.qss</file>
+    <file>strobesync.png</file>
+  </qresource>
+</RCC>
